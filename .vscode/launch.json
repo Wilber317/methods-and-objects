@@ -3,11 +3,18 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Racko",
+            "request": "launch",
+            "mainClass": "Racko",
+            "projectName": "Racko_2a010935"
+        },
+        {
+            "type": "java",
             "name": "main",
             "request": "launch",
             "mainClass": "Racko",
             "projectName": "RackoProject"
-     },
+        },
         {
             "type": "java",
             "name": "Racko",
